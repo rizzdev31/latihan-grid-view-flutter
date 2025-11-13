@@ -1,0 +1,147 @@
+# File: assets/data/products.yaml
+# Struktur Data Produk dalam Format YAML
+
+products:
+  - id: '1'
+    name: 'Laptop Pro Max'
+    price: 15999999
+    image: 'assets/images/products/laptop.png'
+    category: 'Elektronik'
+    description: 'Laptop gaming terbaik dengan performa maksimal, prosesor Intel Core i9, RAM 32GB'
+    rating: 4.8
+    reviews: 256
+    stock: 15
+
+  - id: '2'
+    name: 'Smartphone Ultra'
+    price: 8999999
+    image: 'assets/images/products/phone.png'
+    category: 'Elektronik'
+    description: 'Smartphone flagship dengan kamera 200MP, layar AMOLED 6.8 inci'
+    rating: 4.7
+    reviews: 512
+    stock: 42
+
+  - id: '3'
+    name: 'Headphone Wireless'
+    price: 1299999
+    image: 'assets/images/products/headphone.png'
+    category: 'Audio'
+    description: 'Headphone premium dengan noise cancellation aktif, baterai 50 jam'
+    rating: 4.6
+    reviews: 1024
+    stock: 89
+
+  - id: '4'
+    name: 'Tablet Pro'
+    price: 4999999
+    image: 'assets/images/products/tablet.png'
+    category: 'Elektronik'
+    description: 'Tablet 12 inch dengan layar OLED, stylus presisi tinggi, speaker stereo'
+    rating: 4.9
+    reviews: 342
+    stock: 28
+
+  - id: '5'
+    name: 'Smart Watch'
+    price: 2499999
+    image: 'assets/images/products/watch.png'
+    category: 'Wearable'
+    description: 'Jam tangan pintar dengan GPS terintegrasi, monitor detak jantung, tahan air IP68'
+    rating: 4.5
+    reviews: 678
+    stock: 156
+
+  - id: '6'
+    name: 'Camera Mirrorless'
+    price: 12999999
+    image: 'assets/images/products/camera.png'
+    category: 'Fotografi'
+    description: 'Kamera profesional 45MP dengan video 8K, stabilisasi 8 stop, autofocus cepat'
+    rating: 4.9
+    reviews: 189
+    stock: 12
+
+  - id: '7'
+    name: 'Keyboard Mechanical'
+    price: 899999
+    image: 'assets/images/products/keyboard.png'
+    category: 'Aksesori'
+    description: 'Keyboard gaming RGB dengan switch mekanis Red, kebisingan rendah, programmable'
+    rating: 4.7
+    reviews: 723
+    stock: 234
+
+  - id: '8'
+    name: 'Mouse Gaming'
+    price: 599999
+    image: 'assets/images/products/mouse.png'
+    category: 'Aksesori'
+    description: 'Mouse presisi tinggi untuk gaming profesional, DPI 32000, sensor optik'
+    rating: 4.6
+    reviews: 891
+    stock: 312
+
+  - id: '9'
+    name: 'Monitor Gaming 4K'
+    price: 5999999
+    image: 'assets/images/products/monitor.png'
+    category: 'Elektronik'
+    description: 'Monitor 32 inch 4K 144Hz, panel IPS, response time 1ms, G-Sync kompatibel'
+    rating: 4.8
+    reviews: 456
+    stock: 34
+
+  - id: '10'
+    name: 'External SSD 2TB'
+    price: 1899999
+    image: 'assets/images/products/ssd.png'
+    category: 'Aksesori'
+    description: 'SSD eksternal 2TB USB-C, kecepatan baca 1050MB/s, desain aluminium portabel'
+    rating: 4.7
+    reviews: 567
+    stock: 102
+
+  - id: '11'
+    name: 'Power Bank 50000mAh'
+    price: 699999
+    image: 'assets/images/products/powerbank.png'
+    category: 'Aksesori'
+    description: 'Power Bank 50000mAh dengan charging cepat 100W, port USB-C berganda'
+    rating: 4.5
+    reviews: 1245
+    stock: 456
+
+  - id: '12'
+    name: 'Earbuds Pro Wireless'
+    price: 2199999
+    image: 'assets/images/products/earbuds.png'
+    category: 'Audio'
+    description: 'Earbuds true wireless dengan noise cancellation adaptif, latensi rendah, daya tahan 8 jam'
+    rating: 4.8
+    reviews: 834
+    stock: 178
+
+categories:
+  - name: 'Semua'
+    icon: 'all'
+
+  - name: 'Elektronik'
+    icon: 'devices'
+    color: 'blue'
+
+  - name: 'Audio'
+    icon: 'speaker'
+    color: 'purple'
+
+  - name: 'Wearable'
+    icon: 'watch'
+    color: 'green'
+
+  - name: 'Fotografi'
+    icon: 'camera_alt'
+    color: 'orange'
+
+  - name: 'Aksesori'
+    icon: 'settings'
+    color: 'red'
